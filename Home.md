@@ -11,4 +11,4 @@ Welcome to the OC-Home wiki!
 # What:
 ## Hardware
 * Laptop running MacOS
-* [USB relayboard](github.com/egchon/OC-Home/wiki/Board/)
+* [USB relayboard](https://github.com/egchron/OC-Home/wiki/USB-Relay-board)
