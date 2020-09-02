@@ -14,5 +14,5 @@ Write custom irrigation controller.
 ## Controller software
 Written in golang.
 ## Hardware
-* Laptop running MacOS
+* Computer (MacOs/Linux)
 * [USB relayboard](https://github.com/egchron/OC-Home/wiki/USB-Relay-board)
